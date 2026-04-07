@@ -1,0 +1,15 @@
+[
+  {
+    "id": "bcdf1818-fec0-48c5-ad32-f5bea0d1a1a7",
+    "title": "Buy groceries",
+    "status": "completed",
+    "createdAt": "2026-04-07T22:14:25.312Z",
+    "description": "milk, eggs"
+  },
+  {
+    "id": "8a60a091-a161-4ae0-8f50-58012e860e1d",
+    "title": "Go for a walk",
+    "status": "pending",
+    "createdAt": "2026-04-07T22:15:05.943Z"
+  }
+]
